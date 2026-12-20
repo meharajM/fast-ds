@@ -1,0 +1,4 @@
+interface:
+  display_name: "FAST-DS | India"
+  short_description: "Review foreign disclosures and guide Forms 1 to 4"
+  default_prompt: "Use $fast-ds in beginner mode. Ask one question at a time, check whether I need it, collect only authorized records, and show what is ready or blocked. Leave submission and payment to me."

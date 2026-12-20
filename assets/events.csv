@@ -1,0 +1,1 @@
+case_id,revision,account_id,item_id,event_id,trade_date,settlement_date,event_type,lot_id,currency,units_delta,cash_delta,gross,fees,tax_withheld,source_application_id,matching_event_id,closing_units,closing_cash,source_id,page_or_row,exception
