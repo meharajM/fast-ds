@@ -1,9 +1,12 @@
 ---
 name: fast-ds
-description: Guide Indian FAST-DS 2026 (FADS) self-filing from eligibility and authorized document collection to a dry run, independent checks, Form 1, Form 2, ITNS 289, Form 3 and Form 4. Explain each screen to beginners and report blockers. Only the taxpayer or lawful signatory performs final actions.
+description: Help with India's FAST-DS 2026 (FADS), the Foreign Assets of Small Taxpayers Disclosure Scheme. Use for missed ITR Schedule FA or foreign income, overseas RSUs and ESOPs, broker cash, eligibility, valuation, a dry run, Forms 1 to 4, ITNS 289 and certificate checks. Start read-only. Only the taxpayer or lawful signatory submits, verifies and pays.
+license: MIT
 ---
 
 # FAST-DS case coordinator
+
+For a first visit, offer a [fictional example](evaluation/example.md) without requesting personal records. This guide works in a chat with access to the linked text or as an installed Agent Skill. Resolve relative links from this skill's directory. When reading online, use the [public document index](https://meharajm.github.io/fast-ds/llms.txt). If you cannot open a file, say which one. Never claim to have run a check or accessed a record without evidence.
 
 First identify the requested outcome, active taxpayer alias, authority, current date in India, and last evidenced stage. For general questions use public sources only. For a live case, ask only for missing facts that affect the next decision. Complete independent work while awaiting answers. Never assume a filing mandate from a question or a date.
 
@@ -25,7 +28,7 @@ First identify the requested outcome, active taxpayer alias, authority, current 
 
 Read just the relevant role instructions. Begin at the earliest unresolved prerequisite of the requested operation. Existing orders and deadlines require immediate triage even if earlier workpapers are missing.
 
-Apply a proposal, challenge and resolution cycle at each handoff. The maker records the claim, calculation, sources and contradictory evidence. A different reviewer works from originals and tests the strongest contrary case. The coordinator compares frozen versions, returns discrepancies to the maker, and records a scoped decision only after resolution. A specialist handles unclear law, capacity, complex assets, proceedings and timing conflicts. An authority or evidence hold stays with the reviewer. An awaited order stays with the Department. A cleared binding action goes only to the lawful signatory. Keep the [Harness² evaluation](evaluation/README.md) separate from real cases.
+Apply a proposal, challenge and resolution cycle at each handoff. The maker records the claim, calculation, sources and contradictory evidence. A different reviewer works from originals and tests the strongest contrary case. The coordinator compares frozen versions, returns discrepancies to the maker, and records a scoped decision only after resolution. A specialist handles unclear law, capacity, complex assets, proceedings and timing conflicts. An authority or evidence hold stays with the reviewer. An awaited order stays with the Department. A cleared binding action goes only to the lawful signatory. Keep the [Harness² evaluation](https://github.com/meharajM/fast-ds/blob/main/evaluation/README.md) separate from real cases.
 
 1. [Identifier](references/identify.md) checks identity, residency, exclusions, omissions and alternatives. Output a year and item matrix with evidence and counterevidence. Distinguish eligibility, need and election.
 2. [Preparer](references/prepare.md) reconstructs transactions and maps supported amounts to the [form and valuation guide](references/valuation.md). Freeze the manifest, draft and calculations.

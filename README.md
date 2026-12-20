@@ -1,11 +1,28 @@
-# FAST-DS India · a guided filing review
+# FAST-DS 2026 India · foreign assets, Schedule FA and filing guide
 
-An independent Codex skill for India's **Foreign Assets of Small Taxpayers – Disclosure Scheme, 2026**. It helps you check missed foreign assets and income, organize evidence, compare two calculations, and follow the declaration through the Department's Form 4. You can also use the written guides without Codex.
+**[Visit the interactive guide](https://meharajm.github.io/fast-ds/)** · [AI reading list](https://meharajm.github.io/fast-ds/llms.txt) · [Download the portable skill](https://meharajm.github.io/fast-ds/fast-ds.zip)
+
+An independent guide and open-source Agent Skill for India's **Foreign Assets of Small Taxpayers – Disclosure Scheme, 2026** (FAST-DS or FADS). Review missing ITR Schedule FA entries, overseas RSUs and ESOPs, foreign dividends and brokerage cash. Follow Forms 1–4 and ITNS 289 through the Department's final order. No account is needed to read the guide.
 
 [Start with a worked example](evaluation/example.md) · [Validate your copy](VALIDATION.md) · [Protect taxpayer data](SECURITY.md) · [Check official sources](references/authority.md) · [Contribute](CONTRIBUTING.md)
 
 > [!WARNING]
 > This is an unofficial decision aid. It has been tested on fictional cases. It has no professional tax sign-off or live end-to-end filing validation. It cannot guarantee eligibility, accurate tax treatment, portal acceptance or immunity. Only the taxpayer or lawful signatory submits, e-verifies and pays.
+
+## Use with an AI assistant
+
+**ChatGPT, Claude, Gemini or another chat with web access** — copy the prompt below. The text guide works without installing a skill. If the assistant cannot read links, give it the [fictional example](evaluation/example.md) directly. Never paste personal returns, credentials or account statements into a public service.
+
+> Read https://meharajm.github.io/fast-ds/llms.txt and open the linked FAST-DS guide and fictional example. Tell me which sources you could access. Walk me through the example one question at a time. Do not open accounts, request personal data, submit or pay.
+
+**Codex, Claude Code, Gemini CLI, GitHub Copilot and other compatible Agent Skills clients** — review [SKILL.md](SKILL.md) and [the privacy rules](SECURITY.md) first. If you use Node.js and the third-party [Skills CLI](https://github.com/vercel-labs/skills), run the first command to list available skills without installing. Run the second in your chosen workspace to select a supported client and install. Review prompts and permissions. Keep private records outside the repository.
+
+```sh
+npx skills add meharajM/fast-ds --list
+npx skills add meharajM/fast-ds --skill fast-ds
+```
+
+For a manual install, extract the [portable ZIP](https://meharajm.github.io/fast-ds/fast-ds.zip) into a new folder named `fast-ds` under your client's skills directory. Keep `SKILL.md` at the top level. Ask the client to use the **fast-ds** skill for a fictional dry run. Tool availability, automatic discovery and reviewer isolation vary by client. For a complete development checkout including tests, use the repository below.
 
 ## Before you make a decision
 

@@ -25,4 +25,4 @@ Stop sharing. Revoke exposed links, sessions or credentials through the relevant
 
 Use [GitHub private vulnerability reporting](https://github.com/meharajM/fast-ds/security/advisories/new) when available. Include the affected version, a fictional reproduction, potential impact and suggested mitigation. If private reporting is unavailable, contact a maintainer privately without including sensitive details. Never post a security issue containing exploit details or taxpayer records publicly.
 
-For ordinary documentation errors, use [the contribution guide](CONTRIBUTING.md) and a fictional example. For a personal portal issue use the [Department's grievance service](https://www.incometax.gov.in/iec/foportal/help/how-to-raise-grievances-UM).
+For ordinary documentation errors, use [the contribution guide](https://github.com/meharajM/fast-ds/blob/main/CONTRIBUTING.md) and a fictional example. For a personal portal issue use the [Department's grievance service](https://www.incometax.gov.in/iec/foportal/help/how-to-raise-grievances-UM).

@@ -1,6 +1,7 @@
-name: Offline validation
+name: Validate and publish guide
 
 on:
+  workflow_dispatch:
   push:
     branches: [main]
   pull_request:
@@ -19,3 +20,30 @@ jobs:
           persist-credentials: false
       - name: Validate guides, blank templates and fictional cases
         run: python3 -B evaluation/validate.py
+      - name: Build public guide and verify portable files
+        run: python3 -B site/build.py "${{ runner.temp }}/public"
+      - name: Prepare GitHub Pages artifact
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && github.repository == 'meharajM/fast-ds'
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: ${{ runner.temp }}/public
+          include-hidden-files: true
+
+  publish:
+    needs: synthetic
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && github.repository == 'meharajM/fast-ds'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Deploy verified guide
+        id: publish
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

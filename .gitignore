@@ -11,6 +11,13 @@
 !/.github/workflows/
 !/.github/workflows/validate.yml
 !/SKILL.md
+!/llms.txt
+!/site/
+!/site/build.py
+!/site/index.html
+!/site/style.css
+!/site/guide.js
+!/site/mark.svg
 !/agents/
 !/agents/openai.yaml
 !/assets/

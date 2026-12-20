@@ -1,0 +1,36 @@
+# FAST-DS 2026 India
+
+> Independent, MIT-licensed filing guide and Agent Skill for India's Foreign Assets of Small Taxpayers – Disclosure Scheme (FAST-DS, FADS). It explains Schedule FA omissions, overseas shares, income, eligibility, valuation, payment and certificate review.
+
+Start with the public fictional example. Ask one question at a time. Say which documents were accessible. The reference date is 20 December 2026 IST. Recheck official rules and the filing window before real decisions. This is not a government service. Keep private records outside GitHub. Never request login secrets or claim to have filed, paid or verified something without evidence. Only the taxpayer or lawful signatory performs final actions.
+
+## Start
+
+- [Interactive website](https://meharajm.github.io/fast-ds/): Human-readable guide to the four forms.
+- [Agent instructions](https://meharajm.github.io/fast-ds/SKILL.md): Entry point and boundaries for the fast-ds skill.
+- [Fictional case](https://meharajm.github.io/fast-ds/evaluation/example.md): Walk through a missed holding, separate income and split payments.
+- [Beginner questions](https://meharajm.github.io/fast-ds/references/start.md): Plain-language intake and definitions.
+- [Privacy](https://meharajm.github.io/fast-ds/SECURITY.md): Safe use and reporting rules.
+
+## Review an Indian foreign asset disclosure
+
+- [Authority and eligibility](https://meharajm.github.io/fast-ds/references/authority.md): Dated law, exclusions, deadlines, alternatives and primary references.
+- [Identify gaps](https://meharajm.github.io/fast-ds/references/identify.md): Compare residence, filed ITRs and Schedule FA by year.
+- [Evidence checklist](https://meharajm.github.io/fast-ds/references/collect.md): Returns, employee equity, bank and broker statements.
+- [Valuation](https://meharajm.github.io/fast-ds/references/valuation.md): Categories A and B, RSUs, ESOPs, shares, foreign cash and FX.
+- [Independent verification](https://meharajm.github.io/fast-ds/references/verify.md): Rebuild the figures independently before seeing prior totals.
+- [Decision gates](https://meharajm.github.io/fast-ds/references/readiness.md): Distinguish unresolved issues, signatory review, outstanding orders and verified scope.
+- [Portal walkthrough](https://meharajm.github.io/fast-ds/references/screens.md): Forms 1 to 4, including ITNS 289.
+- [Orders and payments](https://meharajm.github.io/fast-ds/references/orders.md): Match dates, credited amounts, interest and certificate scope.
+
+## Official guidance
+
+- [Income Tax Department Form 1 FAQ](https://www.incometax.gov.in/iec/foportal/newdownloads/form1%20of%20fast%20ds): Check eligibility, current dates and consequences before acting.
+- [CBDT supplementary FAQs](https://www.incometaxindia.gov.in/documents/d/guest/supplementary-faqs-fast-ds-pdf): Check specific fact patterns.
+- [Income Tax Department Form 3 manual](https://www.incometax.gov.in/iec/foportal/newdownloads/form3-um): One-time intimation, credits, errors and Form 4.
+
+## Optional
+
+- [Machine-readable skill index](https://meharajm.github.io/fast-ds/.well-known/agent-skills/index.json): Portable package URL and SHA-256 digest.
+- [Source, installation and contributions](https://github.com/meharajM/fast-ds): Review files before installing or executing them.
+- [Validation notes](https://github.com/meharajM/fast-ds/blob/main/VALIDATION.md): Local checks and limits of synthetic testing.

@@ -21,7 +21,17 @@ The check verifies required files, local Markdown links, header-only CSV templat
 
 If a check fails, read the first error and run the affected command separately. Use an ordinary Python interpreter with assertions enabled. A missing file can indicate an incomplete ZIP. A populated template means stop and move the real record to protected storage before doing anything with Git. Restore a clean template from a trusted copy. Do not edit real amounts to satisfy a test. See [incident response](SECURITY.md) for any prior disclosure.
 
-The [GitHub workflow](.github/workflows/validate.yml) runs the same local checks on pushes to `main` and proposed pull requests. It uses a hosted runner and read-only repository access. No taxpayer account, real documents, AI evaluation or filing credentials are required.
+The [GitHub workflow](.github/workflows/validate.yml) runs the same local checks and builds the website on pushes to `main` and proposed pull requests. The build uses read-only repository access. Only the separate Pages deployment on the original repository's main branch can publish. Pull requests cannot deploy the site. No taxpayer account, real documents, AI evaluation or filing credentials are required.
+
+### Public guide and AI discovery
+
+Run `python3 -B site/build.py ../fast-ds-preview` from the full, clean checkout, using a new output directory. The build checks the public links and the ZIP contents. Serve only the generated directory if you want a local preview. The portable skill is a smaller installation bundle. Use the full checkout to run the validation scripts.
+
+1. Test the [public guide](https://meharajm.github.io/fast-ds/) on desktop and mobile. Check all four forms, the example and the copyable prompt. With scripting disabled the four stages should remain readable.
+2. Check [llms.txt](https://meharajm.github.io/fast-ds/llms.txt), [SKILL.md](https://meharajm.github.io/fast-ds/SKILL.md) and the [skill index](https://meharajm.github.io/fast-ds/.well-known/agent-skills/index.json). The ZIP digest must match the index. Review the contents before installation. The digest checks consistency, not the trustworthiness of the publisher.
+3. With a reviewed [Skills CLI](https://github.com/vercel-labs/skills), run `npx skills add https://meharajm.github.io/fast-ds/ --list` and `npx skills add meharajM/fast-ds --list`. Each should list one skill named `fast-ds`. These optional checks require network access. They do not test a live filing, guarantee search ranking or prove that a particular assistant automatically selects this skill.
+
+The site publishes a [sitemap](https://meharajm.github.io/fast-ds/sitemap.xml) and links the project-specific AI index from the HTML. Some clients only check a domain root. Give them the full project URL or use the GitHub install path. If the project is moved or forked, review the canonical URLs, the Pages workflow's repository condition and the skill index before publishing a separate site.
 
 ## 2 · Check the assistant's judgment
 
